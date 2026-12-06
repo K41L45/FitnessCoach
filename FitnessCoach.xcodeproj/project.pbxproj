@@ -1,0 +1,570 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1B4E46242FC02A8400C83264 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1B4E46232FC02A8400C83264 /* Assets.xcassets */; };
+		1B4E46272FC02A8400C83264 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1B4E46262FC02A8400C83264 /* Preview Assets.xcassets */; };
+		1B4E463C2FC02C4F00C83264 /* FitnessCoachApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B4E463A2FC02C4E00C83264 /* FitnessCoachApp.swift */; };
+		1B4E463F2FC02C7200C83264 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B4E463E2FC02C7100C83264 /* Models.swift */; };
+		1B4E464E2FC02D4600C83264 /* CameraManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B4E464C2FC02D4500C83264 /* CameraManager.swift */; };
+		1B4E464F2FC02D4600C83264 /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B4E464D2FC02D4600C83264 /* HealthKitManager.swift */; };
+		AAV01CE02FC12D4600C83265 /* VoiceFeedbackManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAV01CE12FC12D4600C83265 /* VoiceFeedbackManager.swift */; };
+		AACL01A12FC13B0100C83266 /* ActionClassification.swift in Sources */ = {isa = PBXBuildFile; fileRef = AACL01A22FC13B0100C83266 /* ActionClassification.swift */; };
+		AACL01A32FC13B0100C83267 /* SquatFormPredictor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AACL01A42FC13B0100C83267 /* SquatFormPredictor.swift */; };
+		AAML00012FC14A0000C83268 /* MLCoach.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = AAML00022FC14A0000C83268 /* MLCoach.mlmodel */; };
+		1B4E46512FC02D5300C83264 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B4E46502FC02D5300C83264 /* AppTheme.swift */; };
+		1B8E29B92FC1A65D00F60236 /* CameraAnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B8E29B82FC1A65D00F60236 /* CameraAnalysisView.swift */; };
+		1B92E88E2FC410CB00C93A88 /* ViewModels_v2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B92E88D2FC410CB00C93A88 /* ViewModels_v2.swift */; };
+		1B92E8922FC410F800C93A88 /* OnboardingView_fixed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B92E8912FC410F700C93A88 /* OnboardingView_fixed.swift */; };
+		1B92E8942FC4110F00C93A88 /* WorkoutsView_fixed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B92E8932FC4110F00C93A88 /* WorkoutsView_fixed.swift */; };
+		1B92E8982FC4114400C93A88 /* ActiveWorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B92E8972FC4114400C93A88 /* ActiveWorkoutView.swift */; };
+		1B92E89A2FC412CA00C93A88 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B92E8992FC412CA00C93A88 /* SharedComponents.swift */; };
+		1B92E89C2FC4144D00C93A88 /* ProgressAndProfileViews_v3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B92E89B2FC4144D00C93A88 /* ProgressAndProfileViews_v3.swift */; };
+		1BA47BF32FCE93050053191A /* SkeletonOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BA47BF22FCE93050053191A /* SkeletonOverlayView.swift */; };
+		1BA55D332FC55C5C0001C8FF /* AppState_v2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BA55D322FC55C5C0001C8FF /* AppState_v2.swift */; };
+		1BAA09CA2FC96B8A005756A6 /* Launch Screen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1BAA09C92FC96B8A005756A6 /* Launch Screen.storyboard */; };
+		1BBDAD132FC6B9B300095944 /* GroqService_v2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BBDAD122FC6B9B300095944 /* GroqService_v2.swift */; };
+		1BBDAD152FC6B9CB00095944 /* CoachViewModel_v2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BBDAD142FC6B9CB00095944 /* CoachViewModel_v2.swift */; };
+		1BBDAD1F2FC6BED700095944 /* CoachView_v3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BBDAD1E2FC6BED600095944 /* CoachView_v3.swift */; };
+		1BBDAD212FC6BF0000095944 /* MainTabView_v5.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BBDAD202FC6BF0000095944 /* MainTabView_v5.swift */; };
+		1BBDAD232FC6BF1700095944 /* HomeView_v5.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BBDAD222FC6BF1700095944 /* HomeView_v5.swift */; };
+		1BBDAD282FC6C10100095944 /* CrewAIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BBDAD272FC6C10000095944 /* CrewAIService.swift */; };
+		AABBA0022FC00A0000000002 /* RecommendationModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABBA0012FC00A0000000001 /* RecommendationModels.swift */; };
+		AABBA0042FC00A0000000004 /* APIServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABBA0032FC00A0000000003 /* APIServices.swift */; };
+		AABBA0062FC00A0000000006 /* WorkoutRecommendationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABBA0052FC00A0000000005 /* WorkoutRecommendationEngine.swift */; };
+		AABBA00A2FC00A000000000A /* BackendDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABBA0092FC00A0000000009 /* BackendDiscovery.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1B4E461C2FC02A8100C83264 /* FitnessCoach.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitnessCoach.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B4E46232FC02A8400C83264 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1B4E46262FC02A8400C83264 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		1B4E463A2FC02C4E00C83264 /* FitnessCoachApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FitnessCoachApp.swift; sourceTree = "<group>"; };
+		1B4E463E2FC02C7100C83264 /* Models.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		1B4E464C2FC02D4500C83264 /* CameraManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CameraManager.swift; sourceTree = "<group>"; };
+		1B4E464D2FC02D4600C83264 /* HealthKitManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HealthKitManager.swift; sourceTree = "<group>"; };
+		AAV01CE12FC12D4600C83265 /* VoiceFeedbackManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = VoiceFeedbackManager.swift; sourceTree = "<group>"; };
+		AACL01A22FC13B0100C83266 /* ActionClassification.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ActionClassification.swift; sourceTree = "<group>"; };
+		AACL01A42FC13B0100C83267 /* SquatFormPredictor.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SquatFormPredictor.swift; sourceTree = "<group>"; };
+		AAML00022FC14A0000C83268 /* MLCoach.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = MLCoach.mlmodel; sourceTree = "<group>"; };
+		1B4E46502FC02D5300C83264 /* AppTheme.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		1B4E46532FC02E5B00C83264 /* FitnessCoach.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FitnessCoach.entitlements; sourceTree = "<group>"; };
+		1B8E29B82FC1A65D00F60236 /* CameraAnalysisView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CameraAnalysisView.swift; sourceTree = "<group>"; };
+		1B92E88D2FC410CB00C93A88 /* ViewModels_v2.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ViewModels_v2.swift; sourceTree = "<group>"; };
+		1B92E8912FC410F700C93A88 /* OnboardingView_fixed.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OnboardingView_fixed.swift; sourceTree = "<group>"; };
+		1B92E8932FC4110F00C93A88 /* WorkoutsView_fixed.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WorkoutsView_fixed.swift; sourceTree = "<group>"; };
+		1B92E8972FC4114400C93A88 /* ActiveWorkoutView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ActiveWorkoutView.swift; sourceTree = "<group>"; };
+		1B92E8992FC412CA00C93A88 /* SharedComponents.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		1B92E89B2FC4144D00C93A88 /* ProgressAndProfileViews_v3.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProgressAndProfileViews_v3.swift; sourceTree = "<group>"; };
+		1BA47BF22FCE93050053191A /* SkeletonOverlayView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SkeletonOverlayView.swift; sourceTree = "<group>"; };
+		1BA55D322FC55C5C0001C8FF /* AppState_v2.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppState_v2.swift; sourceTree = "<group>"; };
+		1BAA09C92FC96B8A005756A6 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
+		1BBDAD122FC6B9B300095944 /* GroqService_v2.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GroqService_v2.swift; sourceTree = "<group>"; };
+		1BBDAD142FC6B9CB00095944 /* CoachViewModel_v2.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CoachViewModel_v2.swift; sourceTree = "<group>"; };
+		1BBDAD1E2FC6BED600095944 /* CoachView_v3.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CoachView_v3.swift; sourceTree = "<group>"; };
+		1BBDAD202FC6BF0000095944 /* MainTabView_v5.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainTabView_v5.swift; sourceTree = "<group>"; };
+		1BBDAD222FC6BF1700095944 /* HomeView_v5.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HomeView_v5.swift; sourceTree = "<group>"; };
+		1BBDAD272FC6C10000095944 /* CrewAIService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CrewAIService.swift; sourceTree = "<group>"; };
+		AABBA0012FC00A0000000001 /* RecommendationModels.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RecommendationModels.swift; sourceTree = "<group>"; };
+		AABBA0032FC00A0000000003 /* APIServices.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = APIServices.swift; sourceTree = "<group>"; };
+		AABBA0052FC00A0000000005 /* WorkoutRecommendationEngine.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WorkoutRecommendationEngine.swift; sourceTree = "<group>"; };
+		AABBA0082FC00A0000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AABBA0092FC00A0000000009 /* BackendDiscovery.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BackendDiscovery.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1B4E46192FC02A8100C83264 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1B4E46132FC02A8100C83264 = {
+			isa = PBXGroup;
+			children = (
+				1BAA09C92FC96B8A005756A6 /* Launch Screen.storyboard */,
+				1B4E461E2FC02A8100C83264 /* FitnessCoach */,
+				1B4E461D2FC02A8100C83264 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1B4E461D2FC02A8100C83264 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1B4E461C2FC02A8100C83264 /* FitnessCoach.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1B4E461E2FC02A8100C83264 /* FitnessCoach */ = {
+			isa = PBXGroup;
+			children = (
+				AABBA0082FC00A0000000008 /* Info.plist */,
+				AAML00022FC14A0000C83268 /* MLCoach.mlmodel */,
+				AABBA0072FC00A0000000007 /* Domain */,
+				1BA55D242FC55B1E0001C8FF /* Services */,
+				1B4E46392FC02BA200C83264 /* Resources */,
+				1B4E46382FC02B8B00C83264 /* Utilities */,
+				1B4E46372FC02B8400C83264 /* Managers */,
+				1B4E46312FC02B2D00C83264 /* Views */,
+				1B4E46302FC02B1700C83264 /* ViewModels */,
+				1B4E462F2FC02B0C00C83264 /* Models */,
+				1B4E462E2FC02AFF00C83264 /* App */,
+				1B4E46232FC02A8400C83264 /* Assets.xcassets */,
+				1B4E46252FC02A8400C83264 /* Preview Content */,
+			);
+			path = FitnessCoach;
+			sourceTree = "<group>";
+		};
+		1B4E46252FC02A8400C83264 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				1B4E46262FC02A8400C83264 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		1B4E462E2FC02AFF00C83264 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1BA55D322FC55C5C0001C8FF /* AppState_v2.swift */,
+				1B4E463A2FC02C4E00C83264 /* FitnessCoachApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		1B4E462F2FC02B0C00C83264 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1B4E463E2FC02C7100C83264 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1B4E46302FC02B1700C83264 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				1BBDAD142FC6B9CB00095944 /* CoachViewModel_v2.swift */,
+				1B92E88D2FC410CB00C93A88 /* ViewModels_v2.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		1B4E46312FC02B2D00C83264 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				1BBDAD202FC6BF0000095944 /* MainTabView_v5.swift */,
+				1BA55D2B2FC55B7A0001C8FF /* Coach */,
+				1B92E8992FC412CA00C93A88 /* SharedComponents.swift */,
+				1B4E46362FC02B7100C83264 /* Onboarding */,
+				1B4E46352FC02B5C00C83264 /* Progress */,
+				1B4E46342FC02B5400C83264 /* Camera */,
+				1B4E46332FC02B3F00C83264 /* Workouts */,
+				1B4E46322FC02B3700C83264 /* Home */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1B4E46322FC02B3700C83264 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				1BBDAD222FC6BF1700095944 /* HomeView_v5.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		1B4E46332FC02B3F00C83264 /* Workouts */ = {
+			isa = PBXGroup;
+			children = (
+				1B92E8972FC4114400C93A88 /* ActiveWorkoutView.swift */,
+				1B92E8932FC4110F00C93A88 /* WorkoutsView_fixed.swift */,
+			);
+			path = Workouts;
+			sourceTree = "<group>";
+		};
+		1B4E46342FC02B5400C83264 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				1BA47BF22FCE93050053191A /* SkeletonOverlayView.swift */,
+				1B8E29B82FC1A65D00F60236 /* CameraAnalysisView.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		1B4E46352FC02B5C00C83264 /* Progress */ = {
+			isa = PBXGroup;
+			children = (
+				1B92E89B2FC4144D00C93A88 /* ProgressAndProfileViews_v3.swift */,
+			);
+			path = Progress;
+			sourceTree = "<group>";
+		};
+		1B4E46362FC02B7100C83264 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				1B92E8912FC410F700C93A88 /* OnboardingView_fixed.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		1B4E46372FC02B8400C83264 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				1B4E464C2FC02D4500C83264 /* CameraManager.swift */,
+				1B4E464D2FC02D4600C83264 /* HealthKitManager.swift */,
+				AAV01CE12FC12D4600C83265 /* VoiceFeedbackManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		1B4E46382FC02B8B00C83264 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				1B4E46502FC02D5300C83264 /* AppTheme.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		1B4E46392FC02BA200C83264 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1B4E46532FC02E5B00C83264 /* FitnessCoach.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		1BA55D242FC55B1E0001C8FF /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1BBDAD122FC6B9B300095944 /* GroqService_v2.swift */,
+				1BBDAD272FC6C10000095944 /* CrewAIService.swift */,
+				AABBA0092FC00A0000000009 /* BackendDiscovery.swift */,
+				AABBA0032FC00A0000000003 /* APIServices.swift */,
+				AABBA0052FC00A0000000005 /* WorkoutRecommendationEngine.swift */,
+				AACL01A42FC13B0100C83267 /* SquatFormPredictor.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		1BA55D2B2FC55B7A0001C8FF /* Coach */ = {
+			isa = PBXGroup;
+			children = (
+				1BBDAD1E2FC6BED600095944 /* CoachView_v3.swift */,
+			);
+			path = Coach;
+			sourceTree = "<group>";
+		};
+		AABBA0072FC00A0000000007 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				AABBA0012FC00A0000000001 /* RecommendationModels.swift */,
+				AACL01A22FC13B0100C83266 /* ActionClassification.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1B4E461B2FC02A8100C83264 /* FitnessCoach */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B4E462A2FC02A8400C83264 /* Build configuration list for PBXNativeTarget "FitnessCoach" */;
+			buildPhases = (
+				1B4E46182FC02A8100C83264 /* Sources */,
+				1B4E46192FC02A8100C83264 /* Frameworks */,
+				1B4E461A2FC02A8100C83264 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FitnessCoach;
+			productName = FitnessCoach;
+			productReference = 1B4E461C2FC02A8100C83264 /* FitnessCoach.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1B4E46142FC02A8100C83264 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1B4E461B2FC02A8100C83264 = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+				};
+			};
+			buildConfigurationList = 1B4E46172FC02A8100C83264 /* Build configuration list for PBXProject "FitnessCoach" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1B4E46132FC02A8100C83264;
+			productRefGroup = 1B4E461D2FC02A8100C83264 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1B4E461B2FC02A8100C83264 /* FitnessCoach */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1B4E461A2FC02A8100C83264 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1BAA09CA2FC96B8A005756A6 /* Launch Screen.storyboard in Resources */,
+				1B4E46272FC02A8400C83264 /* Preview Assets.xcassets in Resources */,
+				1B4E46242FC02A8400C83264 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1B4E46182FC02A8100C83264 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B8E29B92FC1A65D00F60236 /* CameraAnalysisView.swift in Sources */,
+				1B92E88E2FC410CB00C93A88 /* ViewModels_v2.swift in Sources */,
+				1BA47BF32FCE93050053191A /* SkeletonOverlayView.swift in Sources */,
+				1B92E8982FC4114400C93A88 /* ActiveWorkoutView.swift in Sources */,
+				1B4E463C2FC02C4F00C83264 /* FitnessCoachApp.swift in Sources */,
+				1B4E46512FC02D5300C83264 /* AppTheme.swift in Sources */,
+				1B92E8942FC4110F00C93A88 /* WorkoutsView_fixed.swift in Sources */,
+				1BBDAD212FC6BF0000095944 /* MainTabView_v5.swift in Sources */,
+				1B4E463F2FC02C7200C83264 /* Models.swift in Sources */,
+				1B92E89A2FC412CA00C93A88 /* SharedComponents.swift in Sources */,
+				1B4E464F2FC02D4600C83264 /* HealthKitManager.swift in Sources */,
+				AAV01CE02FC12D4600C83265 /* VoiceFeedbackManager.swift in Sources */,
+				1B4E464E2FC02D4600C83264 /* CameraManager.swift in Sources */,
+				1BBDAD152FC6B9CB00095944 /* CoachViewModel_v2.swift in Sources */,
+				1BA55D332FC55C5C0001C8FF /* AppState_v2.swift in Sources */,
+				1B92E8922FC410F800C93A88 /* OnboardingView_fixed.swift in Sources */,
+				1BBDAD232FC6BF1700095944 /* HomeView_v5.swift in Sources */,
+				1BBDAD132FC6B9B300095944 /* GroqService_v2.swift in Sources */,
+				1BBDAD282FC6C10100095944 /* CrewAIService.swift in Sources */,
+				AABBA0022FC00A0000000002 /* RecommendationModels.swift in Sources */,
+				AABBA0042FC00A0000000004 /* APIServices.swift in Sources */,
+				AABBA0062FC00A0000000006 /* WorkoutRecommendationEngine.swift in Sources */,
+				AABBA00A2FC00A000000000A /* BackendDiscovery.swift in Sources */,
+				AACL01A12FC13B0100C83266 /* ActionClassification.swift in Sources */,
+				AACL01A32FC13B0100C83267 /* SquatFormPredictor.swift in Sources */,
+				AAML00012FC14A0000C83268 /* MLCoach.mlmodel in Sources */,
+				1B92E89C2FC4144D00C93A88 /* ProgressAndProfileViews_v3.swift in Sources */,
+				1BBDAD1F2FC6BED700095944 /* CoachView_v3.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1B4E46282FC02A8400C83264 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1B4E46292FC02A8400C83264 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1B4E462B2FC02A8400C83264 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FitnessCoach/Resources/FitnessCoach.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FitnessCoach/Preview Content\"";
+				DEVELOPMENT_TEAM = QW8P42W8NA;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FitnessCoach/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.patrick.FitnessCoach;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1B4E462C2FC02A8400C83264 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FitnessCoach/Resources/FitnessCoach.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FitnessCoach/Preview Content\"";
+				DEVELOPMENT_TEAM = QW8P42W8NA;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FitnessCoach/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.patrick.FitnessCoach;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1B4E46172FC02A8100C83264 /* Build configuration list for PBXProject "FitnessCoach" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B4E46282FC02A8400C83264 /* Debug */,
+				1B4E46292FC02A8400C83264 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1B4E462A2FC02A8400C83264 /* Build configuration list for PBXNativeTarget "FitnessCoach" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B4E462B2FC02A8400C83264 /* Debug */,
+				1B4E462C2FC02A8400C83264 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1B4E46142FC02A8100C83264 /* Project object */;
+}

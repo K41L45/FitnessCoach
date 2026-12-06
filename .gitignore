@@ -1,0 +1,30 @@
+# API Keys — jangan pernah commit
+FitnessCoach/Resources/Secrets.xcconfig
+backend/.env
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Added before publishing
+.claude/
+context.md
+CLAUDE.md
+Secrets.xcconfig
+.env
+venv/
+build/
+*.bak
